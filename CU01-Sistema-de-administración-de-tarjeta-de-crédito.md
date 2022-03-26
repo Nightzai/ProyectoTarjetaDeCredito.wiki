@@ -10,7 +10,7 @@
 | Datos entrada| Número de identificación, nombres completos y el salario actual.|
 | Datos salida| Número de tarjeta que puede ser VISA o MASTER de 16 dígitos, la fecha de creación y el salario mas el cupo asignado a la tarjeta.|
 | Actor | Usuario |
-| Requerimiento  base  | RQ01(requerimientos)  RQ02|
+| Requerimiento  base  | RQ01(RQ01-requerimientos)  RQ02|
 | Precondiciones  | N/A|
 | Postcondiciones | Regresar a la pantalla principal |
 | Mockup| |
