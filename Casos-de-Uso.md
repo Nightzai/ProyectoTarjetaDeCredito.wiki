@@ -2,4 +2,4 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-crear tarjeta de crédito) | Crear Tarjeta de Crédito y Usar la Tarjeta de Crédito.   | Alta | 
+| [CU01](CU01-sistema de administración de tarjeta de crédito) | Crear Tarjeta de Crédito y Usar la Tarjeta de Crédito.   | Alta | 
