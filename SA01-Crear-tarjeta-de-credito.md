@@ -1,5 +1,4 @@
-### Sistema de administración de tarjeta de crédito
-
+### Creación de tarjeta de crédito
 ## Identificación 
 
 | Campo| Información|
