@@ -1,6 +1,6 @@
  # Proyecto Administración de Tarjeta de Crédito - Java
 
-Esta aplicación se construye en el curso de Programación Orientada a Objetos en el semestre 2022-2
+La aplicación administra la creación y uso de una tarjeta de crédito. 
 
 | Requerimientos | Versión |
 |------|-----|
