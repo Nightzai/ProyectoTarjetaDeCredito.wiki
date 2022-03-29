@@ -1,4 +1,4 @@
-### Pago de la Taejeta
+### Pago de la Tarjeta
 
 ## Identificación 
 
