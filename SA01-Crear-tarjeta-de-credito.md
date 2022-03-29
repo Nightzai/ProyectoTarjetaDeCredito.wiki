@@ -3,9 +3,9 @@
 
 | Campo| Información|
 | -----| ---- |
-| Nombre | Crear tarjeta de credito |
+| Nombre | Crear tarjeta de crédito |
 | Autor| Emmanuel Carrillo - 29/03/2022 |
-| Descripción | Crear una aplicación para administrar una Tarjeta de crédito, para crear se requiere tipo de identificación, nombres completos y el salario actual. Automáticamente se asigna un número de tarjeta que puede ser VISA o MASTER de 16 dígitos, una fecha de creación, y el salario. Se asigna automáticamente un cupo deberá ser el doble o el triple del salario. |
+| Descripción | Para crear se ingresa el tipo de identificación, nombres completos y el salario actual. Automáticamente se asigna un número de tarjeta que puede ser VISA o MASTER de 16 dígitos, una fecha de creación, y el salario. Se asigna automáticamente un cupo deberá ser el doble o el triple del salario. |
 | Datos entrada| Número de identificación, nombres completos, el salario.|
 | Datos salida| Número de tarjeta que puede ser VISA o MASTER de 16 dígitos, la fecha de creación, el salario mas el cupo asignado a la tarjeta. |
 | Actor | Usuario |
