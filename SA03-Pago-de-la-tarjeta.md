@@ -1,4 +1,4 @@
-### Pago de la Tarjeta
+### Pagar la Tarjeta
 
 ## Identificación 
 
