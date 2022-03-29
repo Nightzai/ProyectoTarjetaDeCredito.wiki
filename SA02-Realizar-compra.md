@@ -21,7 +21,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click en botón comprar. |
-| | 2. Validar que los datos no estén vacíos. |
+| | 2. Validar que los datos no estén vacíos o no sean negativos. |
 | | 3. Validar que los datos no superen lo permitido. |
 | | 4. Generar diferencia entre el cupo actual y el de la compra. |
 | | 5. Imprimir nuevo saldo de tarjeta. |
@@ -30,8 +30,8 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2. Los datos no son vacíos. | 2.1. No almaceno. |
-|  | 2.2. Mensaje en pantalla "Datos vacíos". |
+| 2. Los datos son vacíos o son negativos. | 2.1. No almaceno o son datos negativos. |
+|  | 2.2. Mensaje en pantalla "Datos no validos". |
 |  | 2.3. Volver a la pantalla de realizar compra. |
 | 3. La compra supere lo permitido. | 3.1. Compra supera el monto permitido de la tarjeta. |
 |  | 3.2. Mensaje en pantalla “El monto a gastar supera lo permitido”. |
