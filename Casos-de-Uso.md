@@ -2,6 +2,6 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [SA01](SA01-sistema-de-administración-de-tarjeta-de-crédito) | Crear tarjeta de crédito. | Alta | 
+| [SA01](SA01-crear-tarjeta-de-credito) | Crear tarjeta de crédito. | Alta | 
 | [SA02](SA02-realizar-compra) | Realizar compras. | Alta | 
 | [SA03](SA03-pago-de-la-tarjeta) | Permitir pagar la tarjeta. | Alta | 
