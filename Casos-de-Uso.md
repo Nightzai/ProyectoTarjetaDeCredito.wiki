@@ -4,4 +4,4 @@
 |-------------------------|---------------|-------------------------|
 | [SA01](SA01-sistema-de-administración-de-tarjeta-de-crédito) | Crear tarjeta de crédito. | Alta | 
 | [SA02](SA02-realizar-compra) | Realizar compras. | Alta | 
-| [SA03](SA01-sistema-de-administración-de-tarjeta-de-crédito) | Permitir pagar la tarjeta. | Alta | 
+| [SA03](SA03-pago-de-la-tarjeta) | Permitir pagar la tarjeta. | Alta | 
