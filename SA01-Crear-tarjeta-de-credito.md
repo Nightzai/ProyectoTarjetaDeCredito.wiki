@@ -6,13 +6,13 @@
 | Nombre | Crear tarjeta de crédito |
 | Autor| Emmanuel Carrillo - 29/03/2022 |
 | Descripción | Para crear se ingresa el tipo de identificación, nombres completos y el salario. Automáticamente se asigna un número de tarjeta que puede ser VISA o MASTER de 16 dígitos, una fecha de creación, y el cupo en relación al salario. Se asigna automáticamente un cupo deberá ser el doble o el triple del salario. |
-| Datos entrada| Número de identificación, nombres completos, el salario.|
+| Datos entrada| Número de identificación, tipo de identificación, nombres completos, el salario, tipo de tarjeta a solicitar.|
 | Datos salida| Número de tarjeta que puede ser VISA o MASTER de 16 dígitos, la fecha de creación, el salario mas el cupo asignado a la tarjeta. |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01 |
 | Precondiciones  | N/A|
 | Postcondiciones | Regresar a la pantalla principal |
-| Mockup|![image](https://user-images.githubusercontent.com/99364432/161456738-4a888f83-a40c-40eb-b163-b4c3ea60fa4f.png)|
+| Mockup|![image](https://user-images.githubusercontent.com/99364432/161823674-82a5d335-96a1-4303-81eb-8cf5952f34a1.png)|
 
 
 ## Flujo
