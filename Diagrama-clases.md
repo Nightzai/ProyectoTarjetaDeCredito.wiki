@@ -1,7 +1,8 @@
 ## Diagrama de clases
 El siguiente diagrama de clases podría estar sometido a cambios.
 
-![Diagrama SA01 (7)](https://user-images.githubusercontent.com/99364432/161825692-bf6848f5-a2a9-4033-90a5-49782a2a78e5.png)
+![Diagrama SA01 Ver 11 5](https://user-images.githubusercontent.com/99364432/163690171-c528b167-06ba-4501-8173-5c4270648952.png)
+
 
 
 
