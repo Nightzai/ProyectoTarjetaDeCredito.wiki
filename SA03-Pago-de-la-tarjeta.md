@@ -30,7 +30,7 @@
 | Paso | Solución|
 | -----| ---- |
 | 3. Los datos no son vacíos o son negativos | 3.1. No almaceno o es negativo. |
-|  | 3.2. Mensaje en pantalla "Datos no validos o datos vacios". |
+|  | 3.2. Mensaje en pantalla "No se puede proceder con el pago". |
 |  | 3.3. Volver a la pantalla de pago de tarjeta. |
 
 
