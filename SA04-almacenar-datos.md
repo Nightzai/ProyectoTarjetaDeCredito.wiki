@@ -1,0 +1,36 @@
+### Almacenar Datos
+
+## Identificación 
+
+| Campo| Información|
+| -----| ---- |
+| Nombre | Almacenar Datos |
+| Autor| Emmanuel Carrillo - 29/03/2022 |
+| Descripción | Se debe permitir guardar los datos en un archivo y en una tabla. |
+| Datos entrada| N/A |
+| Datos salida| Archivo con datos binarios y archivos en tabla del programa. |
+| Actor | Usuario |
+| Requerimiento  base  | RQ04|
+| Precondiciones  | N/A|
+| Postcondiciones | N/A|
+| Mockup| ![image](https://user-images.githubusercontent.com/99364432/164356092-4c7963a9-4149-4093-bd4d-795359fb3961.png)|
+
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Hacer click en crear tarjeta. |
+| | 2. Cargar datos en archivo. |
+| | 3. Cargar datos en tabla. |
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| N/A. |
+
+
+
+
