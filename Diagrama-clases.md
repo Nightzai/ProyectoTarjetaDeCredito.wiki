@@ -1,7 +1,10 @@
 ## Diagrama de clases
 
+![Diagrama SA01 (3)](https://user-images.githubusercontent.com/99364432/168857743-e55c4577-3ae8-4272-8b1c-235eff41ab7e.png)
 
-![Diagrama SATC Final](https://user-images.githubusercontent.com/99364432/164360409-453c83fa-0abf-4f5e-af89-c1d8e5392c1e.png)
+
+
+
 
 
 
