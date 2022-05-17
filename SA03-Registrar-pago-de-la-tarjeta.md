@@ -5,7 +5,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Registrar pago la tarjeta |
-| Descripción | Se debe permitir pagar a la tarjeta. Se adiciona el valor del pago al de la tarjeta, puede ser cero el monto ingresado, pero no puede ser negativo. |
+| Descripción | Se debe permitir pagar a la tarjeta. Se adiciona el valor del pago al de la tarjeta, no puede ser cero el monto ingresado ni puede ser negativo. |
 | Datos entrada| Monto a ingresar a la tarjeta.|
 | Datos salida| Cupo disponible después de realizar el pago. |
 | Actor | Usuario |
@@ -28,7 +28,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos o son negativos | 3.1. No almaceno o es negativo. |
+| 3. Los datos no son vacíos o son negativos | 3.1. No almaceno, es cero o es negativo. |
 |  | 3.2. Mensaje en pantalla "No se puede proceder con el pago". |
 |  | 3.3. Volver a la pantalla de pago de tarjeta. |
 
