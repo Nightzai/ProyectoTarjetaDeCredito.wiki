@@ -6,7 +6,7 @@
 | -----| ---- |
 | Nombre | Realizar compra |
 | Autor | Emmanuel Carrillo - 29/03/2022 |
-| Descripción | Se tiene que permitir realizar compras que disminuyan el cupo, esto por medio de una diferencia entre el cupo actual y el valor de la compra, puede ser el valor de la compra cero, pero no puede ser negativo y que la compra no supere el cupo permitido. |
+| Descripción | Se tiene que permitir realizar compras que disminuyan el cupo, esto por medio de una diferencia entre el cupo actual en la tarjeta y el valor de la compra, puede ser el valor de la compra cero, pero no puede ser negativo y que la compra no supere el cupo permitido. |
 | Datos entrada| Valor de compra|
 | Datos salida| Cupo actual después de compra. |
 | Actor | Usuario |
