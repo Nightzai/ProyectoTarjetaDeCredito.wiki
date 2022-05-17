@@ -33,7 +33,7 @@
 | 2. Los datos son vacíos o son negativos. | 2.1. No almaceno o son datos negativos. |
 |  | 2.2. Mensaje en pantalla "Datos no validos". |
 |  | 2.3. Volver a la pantalla de realizar compra. |
-| 3. La compra supere lo permitido. | 3.1. Compra supera el monto permitido de la tarjeta. |
+| 3. La compra supere lo permitido. | 3.1. Compra supera el monto permitido en la tarjeta. |
 |  | 3.2. Mensaje en pantalla “No se puede proceder con la compra”. |
 |  | 3.3. Volver a pantalla de digitación de precio de la compra. |
 
