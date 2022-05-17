@@ -20,15 +20,19 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click en botón pagar. |
-| | 2. Validar datos no estén vacíos o sean negativos. |
-| | 3. Sumar pago al saldo de la tarjeta. |
-| | 4. Imprimir nuevo saldo de tarjeta. |
+| | 2. Buscar la tarjeta. |
+| | 3. Validar datos no estén vacíos, sean negativos o cero. |
+| | 4. Sumar pago al saldo de la tarjeta. |
+| | 5. Imprimir nuevo saldo de tarjeta. |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos o son negativos | 3.1. No almaceno, es cero o es negativo. |
+| 2. Buscar la tarjeta | 2.1. La tarjeta no existe. |
+|  | 2.2. Mensaje en pantalla "La tarjeta no existe, por favor cree la tarjeta". |
+|  | 2.3. Volver a la pantalla de crear tarjeta. |
+| 3. Los datos no son vacíos, son negativos o son cero | 3.1. No almaceno, es cero o es negativo. |
 |  | 3.2. Mensaje en pantalla "No se puede proceder con el pago". |
 |  | 3.3. Volver a la pantalla de pago de tarjeta. |
 
