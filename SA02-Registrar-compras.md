@@ -30,9 +30,9 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2. Buscar si la tarjeta existe. | 2.1. No almaceno, son datos negativos o son cero. |
-|  | 2.2. Mensaje en pantalla "Datos no validos". |
-|  | 2.3. Volver a la pantalla de realizar compra. |
+| 2. Buscar si la tarjeta existe. | 2.1. La tarjeta no existe. |
+|  | 2.2. Mensaje en pantalla "La tarjeta no existe, por favor, cree la tarjeta". |
+|  | 2.3. Volver a la pantalla de crear tarjeta. |
 | 3. Los datos son vacíos, son negativos o son cero. | 2.1. No almaceno, son datos negativos o son cero. |
 |  | 3.2. Mensaje en pantalla "Datos no validos". |
 |  | 3.3. Volver a la pantalla de realizar compra. |
