@@ -5,7 +5,6 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Pagar la Tarjeta |
-| Autor| Emmanuel Carrillo - 29/03/2022 |
 | Descripción | Se debe permitir pagar a la tarjeta. Se adiciona el valor del pago al de la tarjeta, puede ser cero el monto ingresado, pero no puede ser negativo. |
 | Datos entrada| Monto a ingresar a la tarjeta.|
 | Datos salida| Cupo disponible después de realizar después de pago. |
@@ -14,7 +13,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | Regresar a la pantalla principal |
 | Mockup| ![image](https://user-images.githubusercontent.com/99364432/164356092-4c7963a9-4149-4093-bd4d-795359fb3961.png)|
-
+| Autor| Emmanuel Carrillo - 29/03/2022 |
 
 ## Flujo
 
