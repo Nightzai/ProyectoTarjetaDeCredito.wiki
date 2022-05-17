@@ -4,7 +4,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Nombre | Almacenar Datos |
+| Nombre | Almacenar datos |
 | Autor| Emmanuel Carrillo - 29/03/2022 |
 | Descripción | Se debe permitir guardar los datos en un archivo plano y en una tabla. |
 | Datos entrada| N/A |
