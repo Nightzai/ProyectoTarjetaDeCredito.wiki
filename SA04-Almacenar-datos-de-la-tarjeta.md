@@ -5,7 +5,6 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Almacenar datos |
-| Autor| Emmanuel Carrillo - 29/03/2022 |
 | Descripción | Se debe permitir guardar los datos en un archivo plano y en una tabla. |
 | Datos entrada| N/A |
 | Datos salida| Archivo plano con los datos de la tarjeta y datos de la tarjeta en tabla del programa. |
@@ -14,7 +13,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A|
 | Mockup| ![image](https://user-images.githubusercontent.com/99364432/164356092-4c7963a9-4149-4093-bd4d-795359fb3961.png)|
-
+| Autor| Emmanuel Carrillo - 29/03/2022 |
 
 ## Flujo
 
