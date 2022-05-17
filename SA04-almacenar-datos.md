@@ -6,9 +6,9 @@
 | -----| ---- |
 | Nombre | Almacenar Datos |
 | Autor| Emmanuel Carrillo - 29/03/2022 |
-| Descripción | Se debe permitir guardar los datos en un archivo y en una tabla. |
+| Descripción | Se debe permitir guardar los datos en un archivo plano y en una tabla. |
 | Datos entrada| N/A |
-| Datos salida| Archivo con datos binarios y archivos en tabla del programa. |
+| Datos salida| Archivo plano con los datos de la tarjeta y datos de la tarjeta en tabla del programa. |
 | Actor | Usuario |
 | Requerimiento  base  | RQ04|
 | Precondiciones  | N/A|
@@ -21,7 +21,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click en crear tarjeta. |
-| | 2. Cargar datos en archivo. |
+| | 2. Cargar datos en archivo plano. |
 | | 3. Cargar datos en tabla. |
 
 
