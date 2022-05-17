@@ -20,7 +20,7 @@
 | -----| ---- |
 | 1. Registrar los datos entrada. |  |
 | 2. Hacer click en botón Crear tarjeta. | 3. Validar que los datos no estén vacíos o el salario sea cero. |
-| | 4. Generar numero de tarjeta de 16 dígitos, fecha de creación y asignar salario más cuota permitida. |
+| | 4. Generar numero de tarjeta de 16 dígitos, fecha de creación y cuota disponible. |
 | | 5. Imprimir los datos del número de la tarjeta, fecha de creación y cupo generado. |
 | | 6. Generar archivo plano con los datos de la tarjeta creados. |
 ## Excepciones
