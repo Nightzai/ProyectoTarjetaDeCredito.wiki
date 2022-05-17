@@ -1,6 +1,7 @@
 ## Diagrama de clases
 
-![Diagrama SA01 (4)](https://user-images.githubusercontent.com/99364432/168858060-d7adac92-4323-43ce-8442-4bda9162fce0.png)
+![Diagrama SA01 (5)](https://user-images.githubusercontent.com/99364432/168858902-192a7edc-b535-4614-9b62-d9184096ee6c.png)
+
 
 
 
