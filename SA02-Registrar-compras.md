@@ -20,20 +20,24 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click en botón comprar. |
-| | 2. Validar que los datos no estén vacíos, no sea cero o no sean negativos. |
-| | 3. Validar que los datos no superen lo permitido o que no este sin cupo la tarjeta. |
-| | 4. Generar diferencia entre el cupo actual y el de la compra. |
-| | 5. Imprimir nuevo saldo de tarjeta. |
+| | 2. Buscar tarjeta de credito. |
+| | 3. Validar que los datos no estén vacíos, no sea cero o no sean negativos. |
+| | 4. Validar que los datos no superen lo permitido o que no este sin cupo la tarjeta. |
+| | 5. Generar diferencia entre el cupo actual y el de la compra. |
+| | 6. Imprimir nuevo saldo de tarjeta. |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 2. Los datos son vacíos, son negativos o son cero. | 2.1. No almaceno, son datos negativos o son cero. |
+| 2. Buscar si la tarjeta existe. | 2.1. No almaceno, son datos negativos o son cero. |
 |  | 2.2. Mensaje en pantalla "Datos no validos". |
 |  | 2.3. Volver a la pantalla de realizar compra. |
-| 3. La compra supera el cupo disponible en la tarjeta. | 3.1. Compra supera el cupo disponible en la tarjeta. |
-|  | 3.2. Mensaje en pantalla “No se puede proceder con la compra”. |
+| 3. Los datos son vacíos, son negativos o son cero. | 2.1. No almaceno, son datos negativos o son cero. |
+|  | 3.2. Mensaje en pantalla "Datos no validos". |
 |  | 3.3. Volver a la pantalla de realizar compra. |
+| 4. La compra supera el cupo disponible en la tarjeta. | 3.1. Compra supera el cupo disponible en la tarjeta. |
+|  | 4.2. Mensaje en pantalla “No se puede proceder con la compra”. |
+|  | 4.3. Volver a la pantalla de realizar compra. |
 
 
