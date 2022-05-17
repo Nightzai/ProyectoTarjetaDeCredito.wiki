@@ -7,7 +7,7 @@
 | Nombre | Pagar la Tarjeta |
 | Descripción | Se debe permitir pagar a la tarjeta. Se adiciona el valor del pago al de la tarjeta, puede ser cero el monto ingresado, pero no puede ser negativo. |
 | Datos entrada| Monto a ingresar a la tarjeta.|
-| Datos salida| Cupo disponible después de realizar después de pago. |
+| Datos salida| Cupo disponible después de realizar el pago. |
 | Actor | Usuario |
 | Requerimiento  base  | RQ03|
 | Precondiciones  | N/A|
