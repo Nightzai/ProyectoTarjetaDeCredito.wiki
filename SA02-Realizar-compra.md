@@ -5,7 +5,6 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Realizar compra |
-| Autor | Emmanuel Carrillo - 29/03/2022 |
 | Descripción | Se tiene que permitir realizar compras que disminuyan el cupo, esto por medio de una diferencia entre el cupo actual en la tarjeta y el valor de la compra, puede ser el valor de la compra cero, pero no puede ser negativo y que la compra no supere el cupo permitido. |
 | Datos entrada| Valor de compra|
 | Datos salida| Cupo actual después de compra. |
@@ -14,7 +13,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | Regresar a la pantalla principal |
 | Mockup|![image](https://user-images.githubusercontent.com/99364432/164356058-8be8b999-6fe6-43c2-83b6-0cf0dbfd80c5.png)|
-
+| Autor | Emmanuel Carrillo - 29/03/2022 |
 
 ## Flujo
 
