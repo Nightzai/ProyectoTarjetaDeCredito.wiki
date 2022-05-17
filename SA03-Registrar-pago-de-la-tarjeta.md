@@ -4,7 +4,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Nombre | Pagar la Tarjeta |
+| Nombre | Registrar pago la tarjeta |
 | Descripción | Se debe permitir pagar a la tarjeta. Se adiciona el valor del pago al de la tarjeta, puede ser cero el monto ingresado, pero no puede ser negativo. |
 | Datos entrada| Monto a ingresar a la tarjeta.|
 | Datos salida| Cupo disponible después de realizar el pago. |
