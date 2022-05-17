@@ -1,4 +1,4 @@
-### Creación de tarjeta de crédito
+### Creación de la tarjeta de crédito
 ## Identificación 
 
 | Campo| Información|
