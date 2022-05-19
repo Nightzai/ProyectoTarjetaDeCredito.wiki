@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Crear tarjeta de crédito |
-| Descripción | Para crear se ingresa el tipo de identificación, nombres completos y el salario. Automáticamente se asigna un número de tarjeta que puede ser VISA o MASTER de 16 dígitos, una fecha de creación, y el cupo en relación al salario. Se asigna automáticamente un cupo deberá ser el doble o el triple del salario, validar si ya se creo una tarjeta con la identificación creada. |
+| Descripción | Para crear se ingresa la identificación, nombres completos, el salario,  se selecciona el tipo de identificación y el tipo de tarjeta. Automáticamente se asigna un número de tarjeta de 16 dígitos y el tipo de tarjeta puede ser VISA o MASTERCARD dependiendo de lo seleccionado, se genera una fecha de creación y el cupo en relación al salario. El cupo asignado deberá ser el doble o el triple del salario, validar si ya se creo con anterioridad una tarjeta con la identificación digitada. |
 | Datos entrada| Número de identificación, tipo de identificación, nombres completos, el salario, tipo de tarjeta a solicitar.|
 | Datos salida| Número de tarjeta que puede ser VISA o MASTER de 16 dígitos, la fecha de creación, el salario mas el cupo asignado a la tarjeta. |
 | Actor | Usuario |
