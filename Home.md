@@ -5,6 +5,6 @@ La aplicación administra la creación y uso de una tarjeta de crédito, estos u
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| Base de datos |No aplica|
-
+| JUnit |4 o superior|
+| GestorArchivos |Versión 2|
 
