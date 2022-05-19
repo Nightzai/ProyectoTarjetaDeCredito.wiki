@@ -20,7 +20,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click en botón comprar. |
-| | 2. Buscar tarjeta de credito. |
+| | 2. Buscar tarjeta de crédito y la valida. |
 | | 3. Validar que los datos no estén vacíos, no sea cero o no sean negativos. |
 | | 4. Validar que los datos no superen lo permitido o que no este sin cupo la tarjeta. |
 | | 5. Generar diferencia entre el cupo actual y el de la compra. |
