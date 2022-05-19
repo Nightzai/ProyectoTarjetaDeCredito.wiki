@@ -5,7 +5,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Almacenar datos |
-| Descripción | Se debe permitir guardar los datos de la tarjeta en un archivo plano y en una tabla. |
+| Descripción | Se deben guardar los datos de la tarjeta en un archivo plano y en una tabla. |
 | Datos entrada| N/A |
 | Datos salida| Archivo plano con los datos de la tarjeta y cargar datos de la tarjeta en tabla del programa. |
 | Actor | Usuario |
