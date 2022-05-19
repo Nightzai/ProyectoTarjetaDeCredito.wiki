@@ -5,7 +5,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Registrar compras |
-| Descripción | Se busca si la tarjeta existe, si existe muestra el cupo disponible y con este se tiene que permitir realizar compras que disminuyan el cupo, esto por medio de una diferencia entre el cupo actual en la tarjeta y el valor de la compra, la compra no puede ser cero, no puede ser negativo y que la compra no debe superar el cupo permitido. |
+| Descripción | Se busca si la tarjeta existe, si existe muestra el cupo disponible y con este se tiene que permitir realizar compras que disminuyan el cupo, sengresa el valor de la compra y por medio de una diferencia entre el cupo actual en la tarjeta y el valor de la compra, la compra no puede ser cero, no puede ser negativo y que la compra no debe superar el cupo permitido. |
 | Datos entrada| Identificación, tipo de identificación y valor de compra|
 | Datos salida| Cupo actual después de compra. |
 | Actor | Usuario |
