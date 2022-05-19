@@ -10,7 +10,7 @@
 | Datos salida| Cupo disponible después de realizar el pago. |
 | Actor | Usuario |
 | Requerimiento  base  | RQ03|
-| Precondiciones  | N/A|
+| Precondiciones  | Generación de la tarjeta de crédito y generación de deuda. |
 | Postcondiciones | Regresar a la pantalla principal |
 | Mockup| ![image](https://user-images.githubusercontent.com/99364432/164356092-4c7963a9-4149-4093-bd4d-795359fb3961.png)|
 | Autor| Emmanuel Carrillo - 29/03/2022 |
