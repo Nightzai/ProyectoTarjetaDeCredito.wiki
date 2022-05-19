@@ -7,7 +7,7 @@
 | Nombre | Almacenar datos |
 | Descripción | Se debe permitir guardar los datos de la tarjeta en un archivo plano y en una tabla. |
 | Datos entrada| N/A |
-| Datos salida| Archivo plano con los datos de la tarjeta y datos de la tarjeta en tabla del programa. |
+| Datos salida| Archivo plano con los datos de la tarjeta y cargar datos de la tarjeta en tabla del programa. |
 | Actor | Usuario |
 | Requerimiento  base  | RQ04|
 | Precondiciones  | N/A|
