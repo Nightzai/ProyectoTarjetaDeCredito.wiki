@@ -20,7 +20,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click en botón pagar. |
-| | 2. Buscar la tarjeta. |
+| | 2. Buscar si la tarjeta existe. |
 | | 3. Validar datos no estén vacíos, sean negativos o cero. |
 | | 4. Sumar pago al saldo de la tarjeta. |
 | | 5. Imprimir nuevo saldo de tarjeta. |
