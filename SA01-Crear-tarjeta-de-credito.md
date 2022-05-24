@@ -29,10 +29,10 @@
 | -----| ---- |
 | 3. Los datos no son vacíos o salario negativo o el salario sea cero. | 3.1. No almaceno o salario es negativo o el salario sea cero. |
 |  | 3.2. Mensaje en pantalla "Datos no validos". |
-|  | 3.3. Volver a la pantalla de crear tarjeta de crédito. |
-|4. Validar que la identificación no este usada| 4.1. La identifiación ya esta usada por otra tarjeta. |
+|  | 3.3. Volver a la pantalla principal. |
+|4. Validar que la identificación no este usada| 4.1. La identificación ya esta usada por otra tarjeta. |
 || 4.1. Mensaje en pantalla "Ya existe una tarjeta vinculada a la identificación digitada".
-|| 4.2. Volver a la pantalla de crear tarjeta de crédito. |
+|| 4.2. Volver a la pantalla principal. |
 
 
 
