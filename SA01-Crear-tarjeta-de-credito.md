@@ -20,8 +20,8 @@
 | -----| ---- |
 | 1. Registrar los datos entrada. |  |
 | 2. Hacer click en botón Crear tarjeta. | 3. Validar que los datos no estén vacíos o el salario sea cero. |
-| | 4. Generar numero de tarjeta de 16 dígitos, fecha de creación y cuota disponible. |
-| | 5. Imprimir los datos del número de la tarjeta, fecha de creación y cupo generado. |
+| | 4. Validar que la identificación no este usada por otra tarjeta.|
+| 5. Generar numero de tarjeta de 16 dígitos, fecha de creación y cuota disponible. | 5. Imprimir los datos del número de la tarjeta, fecha de creación y cupo generado. |
 | | 6. Generar archivo plano con los datos de la tarjeta creados. |
 ## Excepciones
 
@@ -30,6 +30,9 @@
 | 3. Los datos no son vacíos o salario negativo o el salario sea cero. | 3.1. No almaceno o salario es negativo o el salario sea cero. |
 |  | 3.2. Mensaje en pantalla "Datos no validos". |
 |  | 3.3. Volver a la pantalla de crear tarjeta de crédito. |
+|4. Validar que la identificación no este usada| 4.1. La identifiación ya esta usada por otra tarjeta. |
+|| 4.1. Mensaje en pantalla "Ya existe una tarjeta vinculada a la identificación digitada".
+|| 4.2. Volver a la pantalla de crear tarjeta de crédito. |
 
 
 
