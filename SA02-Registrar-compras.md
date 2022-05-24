@@ -7,7 +7,7 @@
 | Nombre | Registrar compras |
 | Descripción | Se tiene que permitir realizar compras que disminuyan el cupo, se ingresa el valor de la compra y por medio de una diferencia entre el cupo actual en la tarjeta y el valor de la compra se genera el nuevo valor del cupo en la tarjeta, la compra no puede ser cero, no puede ser negativo y que la compra no debe superar el cupo disponible. |
 | Datos entrada| Valor de compra|
-| Datos salida| Cupo actual después de compra. |
+| Datos salida| Cupo actual después de compra y deuda. |
 | Actor | Usuario |
 | Requerimiento  base  |RQ02|
 | Precondiciones  | Generación de la tarjeta de crédito, validación de la existencia de la tarjeta. |
