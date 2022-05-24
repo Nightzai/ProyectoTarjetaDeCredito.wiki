@@ -20,7 +20,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click en botón pagar. |
-| | 2. Validar datos no estén vacíos, sean negativos o cero. |
+| | 2. Validar datos no estén vacíos, sean negativos, sean cero o la deuda sea cero. |
 | | 3. Sumar pago al saldo de la tarjeta. |
 | | 4. Imprimir nuevo saldo de tarjeta. |
 
@@ -28,9 +28,9 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2. Los datos no son vacíos, son negativos o son cero | 2.1. No almaceno, es cero o es negativo. |
-|  | 2.2. Mensaje en pantalla "No se puede proceder con el pago". |
-|  | 2.3. Volver a la pantalla de pago de tarjeta. |
+| 2. Los datos no son vacíos, son negativos o son cero | 2.1. No almaceno, es cero o es negativo o la deuda es cero. |
+|  | 2.2. Mensaje en pantalla "No se puede proceder con el pago" ó "No hay deuda a pagar" ó "No se puede proceder con el pago, valor no valido". |
+|  | 2.3. Volver a la pantalla principal. |
 
 
 
