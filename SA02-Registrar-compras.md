@@ -31,9 +31,9 @@
 | -----| ---- |
 | 2. Los datos son vacíos, son negativos o son cero. | 2.1. No almaceno, son datos negativos o son cero. |
 |  | 2.2. Mensaje en pantalla "Datos no validos". |
-|  | 2.3. Volver a la pantalla de realizar compra. |
+|  | 2.3. Volver a la pantalla principal. |
 | 3. La compra supera el cupo disponible en la tarjeta. | 3.1. Compra supera el cupo disponible en la tarjeta. |
 |  | 3.2. Mensaje en pantalla “No se puede proceder con la compra”. |
-|  | 3.3. Volver a la pantalla de realizar compra. |
+|  | 3.3. Volver a la pantalla principal. |
 
 
