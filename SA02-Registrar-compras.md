@@ -10,7 +10,7 @@
 | Datos salida| Cupo actual después de compra. |
 | Actor | Usuario |
 | Requerimiento  base  |RQ02|
-| Precondiciones  | Generación de la tarjeta de crédito. |
+| Precondiciones  | Generación de la tarjeta de crédito, validación de la existencia de la tarjeta. |
 | Postcondiciones | Regresar a la pantalla principal |
 | Mockup|![image](https://user-images.githubusercontent.com/99364432/164356058-8be8b999-6fe6-43c2-83b6-0cf0dbfd80c5.png)|
 | Autor | Emmanuel Carrillo - 29/03/2022 |
