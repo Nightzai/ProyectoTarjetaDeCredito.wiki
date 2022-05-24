@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ04|
 | Precondiciones  | Generación de los datos de la tarjeta. |
 | Postcondiciones | N/A|
-| Mockup| ![image](https://user-images.githubusercontent.com/99364432/164356092-4c7963a9-4149-4093-bd4d-795359fb3961.png)|
+| Mockup| ![image](https://user-images.githubusercontent.com/99364432/170125084-92d3af28-1405-4815-88c2-845843bdc869.png)|
 | Autor| Emmanuel Carrillo - 29/03/2022 |
 
 ## Flujo
