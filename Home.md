@@ -6,5 +6,6 @@ La aplicación administra la creación y uso de una tarjeta de crédito, estos u
 |------|-----|
 | JDK |1.8 o superior|
 | JUnit |4 o superior|
+| JCalendar |1.4 o superior|
 | GestorArchivos |Versión 2|
 
