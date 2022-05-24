@@ -19,7 +19,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada. |  |
-| 2. Hacer click en botón Crear Tarjeta. | 3. Validar que los datos no estén vacíos o el salario sea cero. |
+| 2. Hacer click en botón Crear Tarjeta. | 3. Validar que los datos no estén vacíos o el salario sea cero o menor de 1'000.000. |
 | | 4. Validar que la identificación no este usada por otra tarjeta.|
 | 5. Generar numero de tarjeta de 16 dígitos, fecha de creación y cuota disponible. | 5. Imprimir los datos del número de la tarjeta, fecha de creación y cupo generado. |
 | | 6. Generar archivo plano con los datos de la tarjeta creados. |
@@ -27,7 +27,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos o salario negativo o el salario sea cero. | 3.1. No almaceno o salario es negativo o el salario sea cero. |
+| 3. Los datos no son vacíos o salario negativo o el salario sea cero o menor de 1'000.000. | 3.1. No almaceno o salario es negativo o el salario es cero o menor de 1'000.000. |
 |  | 3.2. Mensaje en pantalla "Campos Vacios o Datos no Validos" ó "Minimo debe ingresar un salario de 1'000.000 para solicitar la tarjeta de credito" ó "Elija el tipo de documento" ó "Elija el tipo de tarjeta". |
 |  | 3.3. Volver a la pantalla principal. |
 |4. Validar que la identificación no este usada| 4.1. La identificación ya esta usada por otra tarjeta. |
