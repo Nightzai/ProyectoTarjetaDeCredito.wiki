@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ03|
 | Precondiciones  | Generación de la tarjeta de crédito y generación de deuda. |
 | Postcondiciones | Regresar a la pantalla principal |
-| Mockup| ![image](https://user-images.githubusercontent.com/99364432/164356092-4c7963a9-4149-4093-bd4d-795359fb3961.png)|
+| Mockup| ![image](https://user-images.githubusercontent.com/99364432/170124729-9ee4bc55-5d94-4d99-9d70-9a70d2ff43b6.png)|
 | Autor| Emmanuel Carrillo - 29/03/2022 |
 
 ## Flujo
@@ -27,7 +27,7 @@
 ## Excepciones
 
 | Paso | Solución|
-| -----| ---- ||
+| -----| ---- |
 | 2. Los datos no son vacíos, son negativos o son cero | 2.1. No almaceno, es cero o es negativo. |
 |  | 2.2. Mensaje en pantalla "No se puede proceder con el pago". |
 |  | 2.3. Volver a la pantalla de pago de tarjeta. |
