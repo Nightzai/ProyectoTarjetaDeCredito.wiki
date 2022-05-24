@@ -18,20 +18,21 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Hacer click en botón Comprobar Tarjeta. |
-| | 2. Validar que los datos no estén vacíos. |
-| | 3. Validar que los datos esten vinculados a una tarjeta existente. |
-| | 4. Activar funciones de pago y compra. |
+| 1. Registrar los datos de identificación. |
+| 2. Hacer click en botón Comprobar Tarjeta. |
+| | 3. Validar que los datos no estén vacíos. |
+| | 4. Validar que los datos esten vinculados a una tarjeta existente. |
+| | 5. Activar funciones de pago y compra. |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 2. Los datos son vacíos. | 2.1. No se digitaron o seleccionaron datos. |
-|  | 2.2. Mensaje en pantalla "Por favor digite su identificación" ó "Por favor seleccione un  tipo de tarjeta". |
-|  | 2.3. Volver a la pantalla principal. |
-| 3. La tarjeta no existe. | 3.1. La identificación digitada no esta vinculada a ninguna tarjeta |
-|  | 3.2. Mensaje en pantalla “No hay tarjetas vinculadas a la identificación digitada, por favor cree la tarjeta”. |
+| 3. Los datos son vacíos. | 3.1. No se digitaron o seleccionaron datos. |
+|  | 3.2. Mensaje en pantalla "Por favor digite su identificación" ó "Por favor seleccione un  tipo de tarjeta". |
 |  | 3.3. Volver a la pantalla principal. |
+| 4. La tarjeta no existe. | 3.1. La identificación digitada no esta vinculada a ninguna tarjeta |
+|  | 4.2. Mensaje en pantalla “No hay tarjetas vinculadas a la identificación digitada, por favor cree la tarjeta”. |
+|  | 4.3. Volver a la pantalla principal. |
 
 
