@@ -6,4 +6,4 @@
 | RQ02 | Permitir realizar compras que disminuyan el cupo, validar que el valor de la compra no supere el cupo disponible en la tarjeta. | El usuario | El desarrollador |
 | RQ03 | Permitir pagar la tarjeta de acuerdo a la deuda que se tenga, validar que el pago no supere la deuda.| El usuario | El desarrollador |
 | RQ04 | Almacenar datos de la tarjeta en tabla y en un archivo plano.| El usuario | El desarrollador |
-| RQ05 | Validar existencia de la tarjeta.| El usuario | El desarrollador |
+| RQ05 | Validar existencia de la tarjeta para pagos y compras.| El usuario | El desarrollador |
