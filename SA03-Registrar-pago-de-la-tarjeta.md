@@ -21,8 +21,8 @@
 | -----| ---- |
 | 1. Hacer click en botón pagar. |
 | | 2. Validar datos no estén vacíos, sean negativos, sean cero o la deuda sea cero. |
-| | 3. Sumar pago al saldo de la tarjeta. |
-| | 4. Imprimir nuevo saldo de tarjeta. |
+| | 3. Sumar pago al saldo de la tarjeta y restar pago a la deuda. |
+| | 4. Imprimir nuevo saldo de tarjeta y nuevo valor de la deuda. |
 
 ## Excepciones
 
