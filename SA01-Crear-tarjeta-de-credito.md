@@ -31,8 +31,8 @@
 |  | 3.2. Mensaje en pantalla "Campos Vacios o Datos no Validos" ó "Minimo debe ingresar un salario de 1'000.000 para solicitar la tarjeta de credito" ó "Elija el tipo de documento" ó "Elija el tipo de tarjeta". |
 |  | 3.3. Volver a la pantalla principal. |
 |4. Validar que la identificación no este usada| 4.1. La identificación ya esta usada por otra tarjeta. |
-|| 4.1. Mensaje en pantalla "Ya existe una tarjeta vinculada a la identificación digitada".
-|| 4.2. Volver a la pantalla principal. |
+|| 4.2. Mensaje en pantalla "Ya existe una tarjeta vinculada a la identificación digitada".
+|| 4.3. Volver a la pantalla principal. |
 
 
 
